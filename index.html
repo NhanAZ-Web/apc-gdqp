@@ -133,14 +133,121 @@
             font-weight: 500;
         }
 
-        .set-picker select {
-            min-width: 220px;
-            padding: 10px 12px;
+        .set-select-wrap {
+            position: relative;
+            width: min(320px, 100%);
+        }
+
+        .set-select-button {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            width: 100%;
+            min-height: 44px;
+            padding: 10px 14px;
             border: 1px solid var(--blue);
             border-radius: var(--radius-sm);
             background: var(--white);
             color: var(--black);
             font: inherit;
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .set-select-button:hover,
+        .set-select-button[aria-expanded="true"] {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px rgba(25, 62, 106, 0.12);
+        }
+
+        .set-select-button:focus-visible,
+        .set-option:focus-visible {
+            outline: 3px solid rgba(25, 62, 106, 0.32);
+            outline-offset: 2px;
+        }
+
+        .set-select-chevron {
+            width: 9px;
+            height: 9px;
+            flex: 0 0 auto;
+            border-right: 2px solid currentColor;
+            border-bottom: 2px solid currentColor;
+            transform: translateY(-2px) rotate(45deg);
+            transition: transform 0.15s ease;
+        }
+
+        .set-select-button[aria-expanded="true"] .set-select-chevron {
+            transform: translateY(2px) rotate(225deg);
+        }
+
+        .set-select-menu {
+            position: absolute;
+            z-index: 20;
+            top: calc(100% + 7px);
+            right: 0;
+            left: 0;
+            max-height: min(260px, 50vh);
+            overflow-y: auto;
+            padding: 5px;
+            border: 1px solid rgba(25, 62, 106, 0.2);
+            border-radius: var(--radius-sm);
+            background: var(--white);
+            box-shadow: 0 10px 26px rgba(16, 38, 67, 0.16);
+            text-align: left;
+        }
+
+        .set-option {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            min-height: 40px;
+            padding: 8px 11px;
+            border: 0;
+            border-radius: 5px;
+            background: transparent;
+            color: var(--black);
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .set-option:hover,
+        .set-option:focus-visible {
+            background: #edf3fc;
+            color: var(--blue);
+        }
+
+        .set-option[aria-checked="true"],
+        .set-option[aria-checked="true"]:hover,
+        .set-option[aria-checked="true"]:focus-visible {
+            background: var(--blue);
+            color: var(--white);
+        }
+
+        .set-option-check {
+            width: 1.2em;
+            flex: 0 0 auto;
+            margin-left: auto;
+            opacity: 0;
+            text-align: center;
+        }
+
+        .set-option[aria-checked="true"] .set-option-check {
+            opacity: 1;
+        }
+
+        @media (max-width: 600px) {
+            .set-picker {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .set-select-wrap {
+                width: min(100%, 360px);
+            }
         }
 
         .disclaimer {
@@ -850,10 +957,14 @@
                 <span>Thứ tự ngẫu nhiên</span>
             </div>
             <div class="set-picker">
-                <label for="setSelect">Chọn bộ câu hỏi</label>
-                <select id="setSelect">
-                    <option value="all">Tất cả câu hỏi</option>
-                </select>
+                <label id="setSelectLabel" for="setSelectButton">Chọn bộ câu hỏi</label>
+                <div class="set-select-wrap" id="setSelectPicker">
+                    <button class="set-select-button" id="setSelectButton" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="setSelectMenu">
+                        <span id="setSelectValue">Tất cả câu hỏi</span>
+                        <span class="set-select-chevron" aria-hidden="true"></span>
+                    </button>
+                    <div class="set-select-menu hidden" id="setSelectMenu" role="menu" aria-labelledby="setSelectLabel"></div>
+                </div>
             </div>
             <button class="start-btn" id="startBtn">Bắt đầu làm bài</button>
             <p class="disclaimer">Đáp án được nhận diện từ phương án tô đỏ trong tài liệu Word gốc. Tải đề <a href="CAU%20HOI%20ON%20TAP%20L%E1%BA%A6N%201.docx">lần 1</a> hoặc <a href="CAU%20HOI%20ON%20TAP%20L%E1%BA%A6N%202.docx">lần 2</a>.</p>
@@ -945,6 +1056,7 @@
                 this.score = 0;
                 this.answers = [];
                 this.reviewFilter = 'all';
+                this.selectedSet = 'all';
 
                 this.init();
             }
@@ -984,26 +1096,120 @@
             }
 
             populateSetSelect() {
-                const select = document.getElementById('setSelect');
-                for (const set of this.quizMeta.sets || []) {
-                    const option = document.createElement('option');
-                    option.value = set.id;
-                    option.textContent = `${set.label} (${set.count} câu)`;
-                    select.appendChild(option);
+                const menu = document.getElementById('setSelectMenu');
+                const sets = [
+                    { id: 'all', label: 'Tất cả câu hỏi', count: this.questions.length },
+                    ...(this.quizMeta.sets || [])
+                ];
+
+                menu.replaceChildren();
+                for (const set of sets) {
+                    const option = document.createElement('button');
+                    option.type = 'button';
+                    option.className = 'set-option';
+                    option.setAttribute('role', 'menuitemradio');
+                    option.setAttribute('aria-checked', set.id === this.selectedSet ? 'true' : 'false');
+                    option.dataset.setId = set.id;
+
+                    const label = document.createElement('span');
+                    label.textContent = `${set.label} (${set.count} câu)`;
+                    const check = document.createElement('span');
+                    check.className = 'set-option-check';
+                    check.setAttribute('aria-hidden', 'true');
+                    check.textContent = '✓';
+                    option.append(label, check);
+                    option.addEventListener('click', () => this.selectSet(set.id));
+                    menu.appendChild(option);
                 }
+
+                document.getElementById('setSelectValue').textContent = sets[0].label;
             }
 
             updateQuestionCount() {
-                const setId = document.getElementById('setSelect').value;
-                const count = this.questions.filter(question => setId === 'all' || question.set === setId).length;
+                const count = this.questions.filter(question => this.selectedSet === 'all' || question.set === this.selectedSet).length;
                 document.getElementById('questionCount').textContent = `${count} câu hỏi`;
                 document.getElementById('startBtn').disabled = count === 0;
+            }
+
+            openSetMenu() {
+                const button = document.getElementById('setSelectButton');
+                const menu = document.getElementById('setSelectMenu');
+                button.setAttribute('aria-expanded', 'true');
+                menu.classList.remove('hidden');
+                const selected = menu.querySelector('[aria-checked="true"]') || menu.querySelector('[role="menuitemradio"]');
+                selected?.focus();
+            }
+
+            closeSetMenu(restoreFocus = false) {
+                document.getElementById('setSelectButton').setAttribute('aria-expanded', 'false');
+                document.getElementById('setSelectMenu').classList.add('hidden');
+                if (restoreFocus) {
+                    document.getElementById('setSelectButton').focus();
+                }
+            }
+
+            moveSetMenuFocus(direction) {
+                const options = [...document.querySelectorAll('#setSelectMenu [role="menuitemradio"]')];
+                if (options.length === 0) return;
+                const currentIndex = options.indexOf(document.activeElement);
+                const nextIndex = (currentIndex + direction + options.length) % options.length;
+                options[nextIndex].focus();
+            }
+
+            selectSet(setId) {
+                this.selectedSet = setId;
+                const option = document.querySelector(`#setSelectMenu [data-set-id="${setId}"]`);
+                document.querySelectorAll('#setSelectMenu [role="menuitemradio"]').forEach(item => {
+                    item.setAttribute('aria-checked', item === option ? 'true' : 'false');
+                });
+                document.getElementById('setSelectValue').textContent = option.querySelector('span').textContent.replace(/ \(\d+ câu\)$/, '');
+                this.closeSetMenu(true);
+                this.updateQuestionCount();
             }
 
             bindEvents() {
                 // Start button
                 document.getElementById('startBtn').addEventListener('click', () => this.startQuiz());
-                document.getElementById('setSelect').addEventListener('change', () => this.updateQuestionCount());
+
+                const setSelectButton = document.getElementById('setSelectButton');
+                const setSelectMenu = document.getElementById('setSelectMenu');
+                const setSelectPicker = document.getElementById('setSelectPicker');
+                setSelectButton.addEventListener('click', () => {
+                    if (setSelectButton.getAttribute('aria-expanded') === 'true') {
+                        this.closeSetMenu();
+                    } else {
+                        this.openSetMenu();
+                    }
+                });
+                setSelectButton.addEventListener('keydown', (event) => {
+                    if (['ArrowDown', 'ArrowUp', 'Enter', ' '].includes(event.key)) {
+                        event.preventDefault();
+                        this.openSetMenu();
+                    }
+                });
+                setSelectMenu.addEventListener('keydown', (event) => {
+                    if (event.key === 'ArrowDown') {
+                        event.preventDefault();
+                        this.moveSetMenuFocus(1);
+                    } else if (event.key === 'ArrowUp') {
+                        event.preventDefault();
+                        this.moveSetMenuFocus(-1);
+                    } else if (event.key === 'Home' || event.key === 'End') {
+                        event.preventDefault();
+                        const options = [...setSelectMenu.querySelectorAll('[role="menuitemradio"]')];
+                        options[event.key === 'Home' ? 0 : options.length - 1]?.focus();
+                    } else if (event.key === 'Escape') {
+                        event.preventDefault();
+                        this.closeSetMenu(true);
+                    } else if (event.key === 'Tab') {
+                        this.closeSetMenu();
+                    }
+                });
+                document.addEventListener('click', (event) => {
+                    if (!setSelectPicker.contains(event.target)) {
+                        this.closeSetMenu();
+                    }
+                });
 
                 // Navigation buttons
                 document.getElementById('prevBtn').addEventListener('click', () => this.previousQuestion());
@@ -1052,8 +1258,7 @@
             }
 
             startQuiz() {
-                const setId = document.getElementById('setSelect').value;
-                const selectedQuestions = this.questions.filter(question => setId === 'all' || question.set === setId);
+                const selectedQuestions = this.questions.filter(question => this.selectedSet === 'all' || question.set === this.selectedSet);
                 this.currentQuestions = this.shuffleArray([...selectedQuestions]);
                 document.getElementById('donateTitle').textContent = `Tuyệt vời! ${selectedQuestions.length}/${selectedQuestions.length}`;
 
