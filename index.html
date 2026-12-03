@@ -49,6 +49,8 @@
         html {
             -webkit-text-size-adjust: 100%;
             -ms-text-size-adjust: 100%;
+            scrollbar-color: rgba(25, 62, 106, 0.4) transparent;
+            scrollbar-width: thin;
         }
 
         button, input, select, textarea {
@@ -298,23 +300,28 @@
             scrollbar-width: thin;
         }
 
+        html::-webkit-scrollbar,
         .quiz-sidebar::-webkit-scrollbar {
             width: 8px;
         }
 
+        html::-webkit-scrollbar-track,
         .quiz-sidebar::-webkit-scrollbar-track {
             background: transparent;
         }
 
+        html::-webkit-scrollbar-thumb,
         .quiz-sidebar::-webkit-scrollbar-thumb {
             border-radius: 999px;
             background: rgba(25, 62, 106, 0.4);
         }
 
+        html::-webkit-scrollbar-thumb:hover,
         .quiz-sidebar::-webkit-scrollbar-thumb:hover {
             background: var(--blue);
         }
 
+        html::-webkit-scrollbar-button,
         .quiz-sidebar::-webkit-scrollbar-button {
             display: none;
             width: 0;
