@@ -1,0 +1,1860 @@
+{
+  "title": "Ôn tập Giáo dục Quốc phòng và An ninh",
+  "subtitle": "Trắc nghiệm từ bộ câu hỏi ôn tập lần 1 và lần 2",
+  "source": "Bộ câu hỏi ôn tập",
+  "notes": "Đáp án được nhận diện từ phương án tô đỏ trong tài liệu Word gốc.",
+  "sets": [
+    {
+      "id": "lan1",
+      "label": "Ôn tập lần 1",
+      "count": 65
+    },
+    {
+      "id": "lan2",
+      "label": "Ôn tập lần 2",
+      "count": 66
+    }
+  ],
+  "summary": {
+    "total": 131,
+    "Ôn tập lần 1": 65,
+    "Ôn tập lần 2": 66
+  },
+  "questions": [
+    {
+      "id": 1,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Bạo loạn lật đổ gồm có những hình thức nào:",
+      "options": {
+        "A": "Bạo loạn chính trị, bạo loạn vũ trang, kết hợp bạo loạn chính trị với vũ trang.",
+        "B": "Bạo loạn vũ trang, bạo loạn chính trị.",
+        "C": "Bạo loạn vũ trang kết hợp với gây rối.",
+        "D": "Bạo loạn chính trị kết hợp với gây rối."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những giải pháp phòng chống chiến lược “Diễn biến hoà bình”, bạo loạn lật đổ",
+      "options": {
+        "A": "Nâng cao nhận thức về âm mưu phá hoại của kẻ thù.",
+        "B": "Xây dựng các tổ chức chính trị vững mạnh.",
+        "C": "Xây dựng các lực lượng vũ trang đặc biệt là công an vững mạnh.",
+        "D": "Xây dựng ý thức bảo vệ Tổ quốc cho toàn dân."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 3,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những quan điểm trong đấu tranh phòng chống chiến lược “Diễn biến hoà bình”:",
+      "options": {
+        "A": "Là một cuộc đấu tranh giai cấp, dân tộc gay go, quyết liệt, lâu dài và phức tạp trên mọi lĩnh vực.",
+        "B": "Là một cuộc đấu tranh dân tộc rất gay go, quyết liệt trên mọi lĩnh vực.",
+        "C": "Là một cuộc đấu tranh giai cấp gay go, quyết liệt, lâu dài và phức tạp trên mọi lĩnh vực.",
+        "D": "Là một cuộc đấu tranh chính trị giữa chủ nghĩa tư bản và chủ nghĩa xã hội."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 4,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những quan điểm đấu tranh phòng chống chiến lược “Diễn biến hòa bình”:",
+      "options": {
+        "A": "Phát huy sức mạnh tổng hợp của khối đại đoàn kết toàn dân, của cả hệ thống chính trị, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam trong đấu tranh chống \"diễn biến hoà bình\".",
+        "B": "Toàn dân dưới sự lãnh đạo của Đảng.",
+        "C": "Toàn dân, toàn quân dưới sự lãnh đạo của Đảng.",
+        "D": "Toàn dân, lực lượng vũ trang dưới sự lãnh đạo của Đảng.",
+        "E": "Xây dựng sức mạnh tổng hợp của các lực lượng đóng trên địa bàn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 5,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nguyên tắc xử lí khi có bạo loạn diễn ra là:",
+      "options": {
+        "A": "Nhanh gọn, kiên quyết, triệt để đúng đối tượng, không để lan rộng, kéo dài.",
+        "B": "Nhanh gọn, linh hoạt, khôn khéo đúng đối tượng, không để lan rộng, kéo dài.",
+        "C": "Nhanh gọn, kiên quyết, linh hoạt, đúng đối tượng, không để lan rộng, kéo dài.",
+        "D": "Kiên quyết, linh hoạt, mềm dẻo đúng đối tượng, không để lan rộng, kéo dài."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những giải pháp phòng chống chiến lược diễn biến hoà bình, bạo loạn lật đổ:",
+      "options": {
+        "A": "Đẩy mạnh công nghiệp hoá hiện đại hoá, chống nguy cơ tụt hậu kinh tế.",
+        "B": "Đẩy lùi các hủ tục lạc hậu, mê tín dị đoan và các tệ nạn xã hội.",
+        "C": "Xây dựng cơ sở chính trị - xã hội vững mạnh về mọi mặt.",
+        "D": "Xây dựng lòng yêu nước cho tuổi trẻ nhất là học sinh, sinh viên."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thủ đoạn trên lĩnh vực quốc phòng - an ninh trong chiến lược “Diễn biến hoà bình” là:",
+      "options": {
+        "A": "Mua chuộc cán bộ cao cấp của quân đội và lực lượng vũ trang.",
+        "B": "Phủ nhận vai trò quốc phòng an ninh trong sự nghiệp đổi mới.",
+        "C": "Phủ nhận vai trò lãnh đạo của Đảng trong lĩnh vực quốc phòng - an ninh.",
+        "D": "Chia rẽ quân đội, công an, dân quân tự vệ và bộ đội biên phòng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 8,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thủ đoạn “Diễn biến hoà bình”, kẻ thù triệt để lợi dụng chính sách tự do tôn giáo của Đảng ta để:",
+      "options": {
+        "A": "Truyền bá mê tín dị đoan và tư tưởng phản động chống chủ nghĩa xã hội.",
+        "B": "Truyền đạo trái phép nhằm thực hiện âm mưu tôn giáo hoá dân tộc.",
+        "C": "Truyền bá mê tín dị đoan, tập hợp lực lượng để chống phá cách mạng.",
+        "D": "Truyền bá mê tín và tổ chức lực lượng khủng bố."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 9,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những nội dung kẻ thù thực hiện chống phá ta về chính trị:",
+      "options": {
+        "A": "Phá vỡ khối đại đoàn kết toàn dân của các tổ chức chính trị",
+        "B": "Chia rẽ nội bộ, kích động gây rối loạn các tổ chức trong xã hội.",
+        "C": "Cô lập Đảng, Nhà nước với quân đội và nhân dân.",
+        "D": "Kích động đòi thực hiện chế độ “đa nguyên chính trị, đa Đảng đối lập”."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 10,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những nội dung chống phá về chính trị trong chiến lược “Diễn biến hoà bình”",
+      "options": {
+        "A": "Đối lập chủ nghĩa Mac Lênin và tư tưởng Hồ Chí Minh.",
+        "B": "Phủ định chủ nghĩa Mac Lênin.",
+        "C": "Xóa bỏ vai trò lãnh đạo của Đảng và chế độ XHCN.",
+        "D": "Đối lập nhiệm vụ kinh tế và quốc phòng."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những nội dung chống phá về kinh tế của chiến lược “Diễn biến hoà bình”:",
+      "options": {
+        "A": "Khích lệ kinh tế tư nhân phát triển, làm mất vai trò chủ đạo của kinh tế Nhà nước.",
+        "B": "Khích lệ kinh tế 100% vốn nước ngoài phát triển, làm mất vai trò chủ đạo của kinh tế Nhà nước.",
+        "C": "Khích lệ kinh tế cá thể, tiểu chủ phát triển, làm mất vai trò chủ đạo của kinh tế Nhà nước.",
+        "D": "Khích lệ kinh tế tư bản Nhà nước phát triển, làm mất vai trò chủ đạo của kinh tế Nhà nước."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những thủ đoạn chống phá trên lĩnh vực đối ngoại trong chiến lược “Diễn biến hoà bình”:",
+      "options": {
+        "A": "Chia rẽ Việt Nam với các nước xã hội chủ nghĩa và các nước tiến bộ.",
+        "B": "Chia rẽ Việt Nam với Lào và các nước xã hội chủ nghĩa.",
+        "C": "Chia rẽ Việt Nam với Campuchia và các nước tiến bộ.",
+        "D": "Chia rẽ Việt Nam với Lào, Campuchia và các nước xã hội chủ nghĩa."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 13,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Mục đích của các thế lực thù địch khi tuyên truyền luận điệu “phi chính trị hoá” LLVT là",
+      "options": {
+        "A": "Phá hoại trật tự, an toàn xã hội.",
+        "B": "Gây rối loạn trật tự, trị an.",
+        "C": "Kích động bạo loạn chính trị ở quy mô lớn.",
+        "D": "Xóa bỏ vai trò lãnh đạo của Đảng với lực lượng vũ trang."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 14,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Chủ nghĩa đế quốc và các thế lực thù địch sử dụng các vấn đề nhạy cảm nào sau đây để chống phá cách mạng Việt Nam?",
+      "options": {
+        "A": "Dân tộc.",
+        "B": "Tôn giáo.",
+        "C": "Nhân quyền.",
+        "D": "Cả 3 vấn đề trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Chiến lược “Diễn biến hòa bình” hình thành và phát triển qua mấy giai đoạn?",
+      "options": {
+        "A": "Hai giai đoạn.",
+        "B": "Ba giai đoạn.",
+        "C": "Bốn giai đoạn.",
+        "D": "Năm giai đoạn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 16,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Bạo loạn lật đổ chủ yếu diễn ra trên lĩnh vực nào?",
+      "options": {
+        "A": "Kinh tế",
+        "B": "Văn hoá",
+        "C": "Ngoại giao",
+        "D": "Chính trị"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 17,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Chiến lược “Diễn biến hoà bình” được thực hiện theo phương châm nào?",
+      "options": {
+        "A": "Đánh nhanh – thắng nhanh.",
+        "B": "Cơ bản – lâu dài.",
+        "C": "Mềm – ngầm – sâu.",
+        "D": "Đánh chậm – tiến chắc."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 18,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những nội dung giáo dục chính trị đối với dân quân tự vệ là:",
+      "options": {
+        "A": "Giáo dục truyền thống đánh giặc giữ nước, .",
+        "B": "Giáo dục truyền thống dân tộc, tinh thần yêu nước, yêu chế độ xã hội chủ nghĩa.",
+        "C": "Giáo dục truyền thống đấu tranh dũng cảm.",
+        "D": "Giáo dục truyền thống kiên quyết chống giặc ngoại xâm của dân tộc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 19,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thành phần của dân quân tự vệ gồm:",
+      "options": {
+        "A": "Lực lượng cơ động và lực lượng rộng rãi.",
+        "B": "Lực lượng tại chỗ, cơ động, thường trực, tự vệ biển, phòng không…",
+        "C": "Lực lượng quân sự và lực lượng an ninh nhân dân.",
+        "D": "Lực lượng cơ động tại chỗ đánh địch và lực lượng dự bị."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Độ tuổi của công dân Việt Nam tham gia lực lượng dân quân tự vệ là:",
+      "options": {
+        "A": "Đủ 18 tuổi đến 42 tuổi cho nam công dân; đủ 18 tuổi đến 35 tuổi cho nữ công dân.",
+        "B": "Đủ 18 tuổi đến 42 tuổi cho nam công dân; đủ 18 tuổi đến hết 30 cho nữ công dân.",
+        "C": "Đủ 18 tuổi đến hết 45 tuổi cho nam công dân; đủ 18 tuổi đến hết 40 tuổi cho nữ công dân.",
+        "D": "Đủ 20 tuổi đến 45 tuổi cho nam công dân; đủ 20 tuổi đến hết 35 tuổi cho nữ công dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 21,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Vị trí, vai trò của Dân quân tự vệ",
+      "options": {
+        "A": "Dân quân tự vệ là lực lượng cơ bản trong xây dựng nền quốc phòng toàn dân",
+        "B": "Dân quân tự vệ là lực lượng xung kích trong xây dựng nền quốc phòng toàn dân",
+        "C": "Dân quân tự vệ là lực lượng chiến lược trong sự nghiệp xây dựng và bảo vệ Tổ quốc",
+        "D": "Dân quân tự vệ là lực lượng xung kích trong xây dựng nền quốc phòng toàn dân và an ninh nhân dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 22,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thực hiện huấn luyện, diễn tập, kiểm tra đối với lực lượng dự bị động viên nhằm:",
+      "options": {
+        "A": "Giúp nâng cao chất lượng đáp ứng yêu cầu sẵn sàng chiến đấu và chiến đấu.",
+        "B": "Giúp nâng cao chất lượng đáp ứng yêu cầu động viên tham gia mở rộng quân đội.",
+        "C": "Giúp nâng cao chất lượng đáp ứng yêu cầu động viên và tổng động viên khi có lệnh.",
+        "D": "Giúp lãnh đạo, chỉ huy nắm được thực trạng tổ chức, xây dựng lực lượng dự bị động viên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Xây dựng lực lượng dự bị động viên đặt dưới sự  lãnh đạo của Đảng, các cấp ở địa phương, Bộ, Ngành nhằm:",
+      "options": {
+        "A": "Duy trì sức mạnh chiến đấu của lực lượng dự bị động viên đáp ứng yêu cầu nhiệm vụ mới.",
+        "B": "Hoàn thiện cơ chế lãnh đạo và tăng cường chất lượng cho lực lượng vũ trang nhân dân.",
+        "C": "Bảo đảm cho lực lượng DBĐV luôn có phương hướng, mục tiêu xây dựng đúng đắn, bảo đảm sức mạnh của quân đội đáp ứng yêu cầu bảo vệ vững chắc Tổ quốc xã hội chủ nghĩa.",
+        "D": "Hoàn thiện và tăng cường số lượng, chất lượng cho lực lượng vũ trang khi có chiến tranh."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 24,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những quan điểm, nguyên tắc xây dựng lực lượng dự bị động viên là:",
+      "options": {
+        "A": "Bảo đảm số lượng đủ, chất lượng cao toàn diện, rộng khắp, sẵn sàng chiến đấu cao.",
+        "B": "Bảo đảm toàn diện nhưng có trọng điểm chủ yếu xây dựng chất lượng.",
+        "C": "Bảo đảm số lượng đủ, chất lượng cao, xây dựng toàn diện nhưng có trọng tâm, trọng điểm.",
+        "D": "Bảo đảm số lượng đông, chất lượng cao cho những đơn vị sẵn sàng chiến đấu."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 25,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Tổ chức, biên chế đơn vị dự bị động viên phải theo nguyên tắc:",
+      "options": {
+        "A": "Theo mức độ sức khoẻ, theo tuổi đời và theo cư trú.",
+        "B": "Theo trình độ chuyên môn nghiệp vụ, theo hạng, theo nơi cư trú.",
+        "C": "Theo quân hàm, theo chức vụ và theo sức khoẻ.",
+        "D": "Theo hạng, theo trình độ văn hoá và theo tuổi đời."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Phương châm huấn luyện đối với lực lượng dự bị động viên:",
+      "options": {
+        "A": "Chất lượng, thiết thực, hiệu quả tập trung vào khoa học quân sự hiện đại.",
+        "B": "Cơ bản, thống nhất coi trọng khâu kỹ thuật tác chiến, phối hợp giữa các lực lượng.",
+        "C": "Chất lượng, thiết thực, hiệu quả, sát thực tế chiến đấu tại địa bàn.",
+        "D": "Chất lượng, thiết thực, hiệu quả, tập trung có trọng tâm, trọng điểm."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Biện pháp xây dựng lực lượng Dự bị động viên trong giai đoạn hiện nay là:",
+      "options": {
+        "A": "Thường xuyên giáo dục sâu rộng trong toàn Đảng, toàn dân, toàn quân về vị trí, nhiệm vụ, những quan điểm của Đảng, Nhà nước đối với lực lượng dự bị động viên",
+        "B": "Thường xuyên củng cố, kiện toàn, bồi dưỡng cơ quan và đội ngũ cán bộ làm công tác xây dựng lực lượng dự bị động viên",
+        "C": "Thực hiện đầy đủ, nghiêm túc các chế độ, chính sách của Đảng và Nhà nư¬ớc đối với lực lư¬ợng dự bị động viên.",
+        "D": "Cả 03 biện pháp trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 28,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nội dung xây dựng lực lượng dự bị động viên là:",
+      "options": {
+        "A": "Tạo nguồn, đăng ký, quản lý lực lượng dự bị động viên.",
+        "B": "Tạo nguồn, đăng ký, biên chế lực lượng dự bị động viên.",
+        "C": "Tạo nguồn, đăng ký, tổ chức lực lượng dự bị động viên theo kế hoạch.",
+        "D": "Tạo nguồn, đăng ký, kiểm tra lực lượng dự bị động viên theo pháp lệnh qui định."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 29,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Trong xây dựng, huy động lực lượng dự bị động viên hành vi nào sau đây bị nghiêm cấm?",
+      "options": {
+        "A": "Huy động, điều động lực lượng dự bị động viên đột xuất.",
+        "B": "Phân biệt đối xử về thành phần xã hội, dân tộc trong xây dựng, huy động lực lượng dự bị động viên.",
+        "C": "Trốn tránh thực hiện trách nhiệm của quân nhân dự bị, nghĩa vụ của chủ phương tiện kỹ thuật dự bị được huy động, điều động.",
+        "D": "Không đăng ký vào đơn vị dự bị sau khi hoàn thành nghĩa vụ quân sự."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 30,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nội dung của phương châm xây dựng dân quân tự vệ hiện nay",
+      "options": {
+        "A": "Chú trọng chất lượng chính trị.",
+        "B": "Coi trọng chất lượng là chính.",
+        "C": "Tăng cường sức mạnh chiến đấu.",
+        "D": "Xây dựng toàn diện."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Lực lượng dân quân tự vệ đặt dưới sự quản lý, điều hành của:",
+      "options": {
+        "A": "Chính phủ và Bộ chỉ huy quân sự các cấp.",
+        "B": "Đảng ủy và ủy ban nhân dân các cấp.",
+        "C": "Chính phủ và Bộ Quốc phòng.",
+        "D": "Chính phủ và ủy ban nhân dân các cấp."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 32,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Trường hợp nào sau đây được huy động lực lượng dự bị động viên?",
+      "options": {
+        "A": "Khi thi hành lệnh thiết quân luật.",
+        "B": "Để phòng, chống, khắc phục hậu quả thảm họa, thiên tai, dịch bệnh nguy hiểm.",
+        "C": "Khi thực hiện lệnh tổng động viên hoặc động viên cục bộ.",
+        "D": "Tất cả các đáp án đều đúng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 33,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những nguyên tắc xây dựng lực lượng dự bị động viên là gì?",
+      "options": {
+        "A": "Xây dựng theo kế hoạch của Bộ Quốc phòng.",
+        "B": "Ứng dụng thành tựu khoa học kỹ thuật, công nghệ trong xây dựng và huy động.",
+        "C": "Đăng ký, tạo nguồn và quản lý tại địa phương.",
+        "D": "Tăng cường hoạt động đối ngoại học hỏi kinh nghiệm nước khác trong xây dựng và huy động."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 34,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Điền từ còn thiếu vào câu sau: \"Lãnh hải của Việt Nam: là  vùng biển có chiều rộng …tính từ đường cơ sở, có chế độ pháp lý như lãnh thổ đất liền",
+      "options": {
+        "A": "12 hải lý",
+        "B": "24 hải lý",
+        "C": "200 hải lý",
+        "D": "350 hải lý"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Theo quy ước quốc tế, 1 hải lý bằng bao nhiêu mét?",
+      "options": {
+        "A": "1258 m.",
+        "B": "1285 m.",
+        "C": "1582 m.",
+        "D": "1852 m."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 36,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "“Hãy chọn cụm từ đúng: Vùng nội thủy là vùng biển nằm ở:…”",
+      "options": {
+        "A": "Phía trong đường cơ sở.",
+        "B": "Phía ngoài đường cơ sở.",
+        "C": "Phía trong đường biên giới quốc gia trên biển.",
+        "D": "Phía ngoài đường biên giới quốc gia trên"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thế nào là lãnh thổ quốc gia?",
+      "options": {
+        "A": "Là phạm vi không gian được giới hạn bởi biên giới quốc gia.",
+        "B": "Là phạm vi không gian bao gồm vùng đất và vùng nước, vùng biển.",
+        "C": "Là phạm vi không gian được giới hạn bởi biên giới quốc gia thuộc chủ quyền hoàn toàn và đầy đủ của một quốc gia.",
+        "D": "Là một phần của trái đất bao gồm vùng đất và vùng trời của quốc gia."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thế nào là biên giới quốc gia?",
+      "options": {
+        "A": "Là đường và mặt thẳng đứng giới hạn bởi chủ quyền lãnh thổ quốc gia.",
+        "B": "Là đường và mặt thẳng đứng đi qua đường đó để giới hạn biên giới quốc gia.",
+        "C": "Là đường và mặt phẳng thẳng đứng theo đường đó để xác định biên giới quốc gia.",
+        "D": "Là đường cụ thể được thể hiện trên bản đồ để giới hạn lãnh thổ quốc gia."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 39,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Biên giới quốc gia được cấu thành bởi bộ phận nào sau đây?",
+      "options": {
+        "A": "Biên giới quốc gia trên đất liền.",
+        "B": "Biên giới quốc gia trên biển.",
+        "C": "Biên giới quốc gia trên không và trong lòng đất.",
+        "D": "Cả 3 lựa chọn trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Biên giới quốc gia Việt Nam bao gồm.",
+      "options": {
+        "A": "Biên giới quốc gia trên đất liền và trên biển và trên không.",
+        "B": "Biên giới quốc gia trong lòng đất và trên biển.",
+        "C": "Biên giới quốc gia trên không, trên biển và trong lòng đất",
+        "D": "Biên giới quốc gia trên đất liền, trên biển, trên không và trong lòng đất."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những quan điểm của Đảng, Nhà nước về xây dựng và bảo vệ chủ quyền, lãnh thổ biên giới quốc gia là:",
+      "options": {
+        "A": "Tăng cường mở rộng quan hệ đối ngoại với các nước láng giềng và trên thế giới.",
+        "B": "Tăng cường hợp tác với các nước trên thế giới vì hoà bình, ổn định và phát triển lâu dài.",
+        "C": "Tăng cường hợp tác phát triển kinh tế, văn hoá, xây dựng lực lượng vũ trang bảo vệ Tổ quốc.",
+        "D": "Xây dựng biên giới hoà bình, hữu nghị, ổn định; giải quyết các vấn đề tranh chấp thông qua đàm phán hoà bình, tôn trọng độc lập, chủ quyền, toàn vẹn lãnh thổ và lợi ích chính đáng của nhau"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 42,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan điểm nhất quán của Việt Nam về hai quần đảo Hoàng Sa và Trường Sa là:",
+      "options": {
+        "A": "Việt Nam đã chiếm hữu hoàn toàn hai quần đảo Hoàng Sa và Trường Sa.",
+        "B": "Việt Nam khẳng định chủ quyền không thể tranh cãi, có đầy đủ chứng cứ lịch sử và cơ sở pháp lý về 02 quần đảo Trường Sa và Hoàng Sa.",
+        "C": "Việt Nam đã chiếm hữu thật sự quần đảo Hoàng Sa và Trường Sa từ Thế kỷ 18.",
+        "D": "Việt Nam đã chiếm hữu một phần hai quần đảo Hoàng Sa và Trường Sa."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan điểm của Đảng, Nhà nước ta trong giải quyết các vấn đề tranh chấp lãnh thổ, biển đảo và biên giới:",
+      "options": {
+        "A": "Thông qua các cơ quan tài phán và công ước của Liên Hợp quốc về lãnh thổ, biển đảo và biên giới",
+        "B": "Thương lượng hòa bình, tôn trọng độc lập, chủ quyền toàn vẹn lãnh thổ và lợi ích chính đáng của nhau",
+        "C": "Bằng con đường ngoại giao trên tinh thần bình đẳng đôi bên cùng có lợi",
+        "D": "Bằng nhiều biện pháp kể cả biện pháp sử dụng vũ lực để giải quyết tranh chấp."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 44,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Vùng nội thuỷ của lãnh thổ quốc gia:",
+      "options": {
+        "A": "Là vùng nước được giới hạn bởi một bên là bờ biển và một bên khác là lãnh hải.",
+        "B": "Là vùng nước biển nằm ở phía trong của đường cơ sở.",
+        "C": "Là vùng nước nằm ở bên ngoài đường cơ sở.",
+        "D": "Là vùng nước được giới hạn bởi đường cơ sở và đường biên giới trên biển."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Vùng nước lãnh hải của lãnh thổ quốc gia:",
+      "options": {
+        "A": "Là vùng biển nằm bên ngoài và tiếp liền với vùng tiếp giáp lãnh hải.",
+        "B": "Là vùng biển có chiều rộng 12 hải lý tính từ đường cơ sở.",
+        "C": "Là vùng biển có chiều rộng 12 hải lý tính từ đường cơ sở vào trong.",
+        "D": "Là vùng biển nằm bên ngoài vùng nội thuỷ có chiều rộng 24 hải lý."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 46,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thế nào chủ quyền quốc gia?",
+      "options": {
+        "A": "Là quyền tối cao của một quốc gia trong phạm vi lãnh thổ của mình.",
+        "B": "Là quyền làm chủ một cách độc lập, toàn vẹn và đầy đủ về lập pháp, hành pháp và tư pháp.",
+        "C": "Là quyền thiêng liêng mọi vấn đề chính trị, kinh tế, văn hoá - xã hội do quốc gia quyết định.",
+        "D": "Là quyền tự quyết định mọi vấn đề đối nội, đối ngoại của quốc gia."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 47,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Thế nào là chủ quyền lãnh thổ quốc gia?",
+      "options": {
+        "A": "Là quyền tối cao, tuyệt đối, riêng biệt đối với quốc gia trên vùng lãnh thổ của mình.",
+        "B": "Là quyền thiêng liêng bất khả xâm phạm, quyết định mọi vấn đề của quốc gia trên vùng lãnh thổ của mình.",
+        "C": "Là một bộ phận của chủ quyền quốc gia, khẳng định quyền làm chủ của quốc gia đó trên vùng lãnh thổ của mình.",
+        "D": "Là một bộ phận của chủ quyền quốc gia, là quyền quyết định mọi vấn đề chính trị, kinh tế, văn hoá, xã hội."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nội dung cơ bản nào sau đây là nguyên tắc bất khả xâm phạm trong giải quyết chủ quyền quốc gia:",
+      "options": {
+        "A": "Chủ quyền lãnh thổ quốc gia là tuyệt đối bất khả xâm phạm.",
+        "B": "Biên giới quốc gia là ổn định, bất khả xâm phạm.",
+        "C": "Cấm dùng các thủ đoạn hoặc lực lượng vũ trang xâm nhập lãnh thổ.",
+        "D": "Nghiêm cấm bất cứ thủ đoạn gây rối nào làm thay đổi biên giới quốc gia."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Giải pháp cơ bản của Đảng, nhà nước về xây dựng và bảo vệ chủ quyền lãnh thổ, biển đảo và biên giới quốc gia:",
+      "options": {
+        "A": "Đẩy mạnh tuyên truyền, giáo dục trong toàn Đảng, toàn dân và toàn quân về bảo vệ chủ quyền lãnh thổ, biển đảo và biên giới quốc gia;",
+        "B": "Hoàn thiện hệ thống pháp luật, các văn bản quy phạm pháp luật về bảo vệ chủ quyền lãnh thổ, biển đảo và biên giới quốc gia",
+        "C": "Tăng cường sự lãnh đạo của Đảng, nâng cao năng lực quản lý, điều hành của Nhà nước, sự phối hợp chặt chẽ của các ngành, các lực lượng từ Trung ương đến địa phương",
+        "D": "Cả 03 đáp án trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 50,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan hệ dân tộc, sắc tộc hiện nay trên thế giới vẫn diễn ra rất phức tạp, nóng bỏng ở phạm vi:",
+      "options": {
+        "A": "Châu Phi và Châu Mỹ La Tinh.",
+        "B": "Châu Á và Châu Âu.",
+        "C": "Các nước Xã hội chủ nghĩa.",
+        "D": "Phạm vi quốc gia, khu vực và quốc tế."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 51,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan điểm chính sách về dân tộc và đoàn kết dân tộc ở nước ta hiện nay được Đảng xác định như thế nào:",
+      "options": {
+        "A": "Là đặc biệt quan trọng của cách mạng nước ta .",
+        "B": "Là nguồn sức mạnh chủ yếu của đất nước ta.",
+        "C": "Là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam.",
+        "D": "Có ý nghĩa quyết định thắng lợi của sự nghiệp cách mạng nước ta"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 52,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những giải pháp cơ bản đấu tranh phòng chống lợi dụng vấn đề dân tộc, tôn giáo là:",
+      "options": {
+        "A": "Tạo mọi điều kiện cho đồng bào các dân tộc, các tôn giáo thực hiện tốt nghĩa vụ của mình đối với đất nước",
+        "B": "Chăm lo nâng cao đời sống vật chất, tinh thần của đồng bào các dân tộc, các tôn giáo.",
+        "C": "Chú trọng công tác giáo dục thuyết phục đối với các già làng, trưởng bản, chức sắc tôn giáo",
+        "D": "Kịp thời phát hiện, ngăn chặn đối phó có hiệu quả đối với những lực lượng phản động."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 53,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Theo tư tưởng Hồ Chí Minh, về vấn đề dân tộc và giải quyết vấn đề dân tộc:",
+      "options": {
+        "A": "Trung thành với quan điểm chủ nghĩa Mác - Lênin, bám sát thực tiễn cách mạng, đặc điểm các dân tộc ở Việt Nam",
+        "B": "Xây dựng, củng cố khối đại đoàn kết dân tộc và đoàn kết quốc tế của dân tộc Việt Nam.",
+        "C": "Xây dựng quan hệ tốt đẹp giữa các dân tộc trong đại gia đình các dân tộc Việt Nam và giữa dân tộc Việt Nam với các quốc gia dân tộc trên thế giới",
+        "D": "Cả 03 ý trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 54,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Tôn giáo là một hình thái ý thức xã hội, phản ánh hiện thực khách quan, theo:",
+      "options": {
+        "A": "Trào lưu của xã hội phù hợp với tư tưởng, tình cảm, niềm tin của con người",
+        "B": "Quy luật phát triển của đời sống xã hội, được mọi người tin tưởng tham gia",
+        "C": "Quan niệm hoang đường, ảo tưởng, phù hợp với tâm lý, hành vi của con người.",
+        "D": "Chuẩn mực đạo đức, truyền thống được con người tiếp nhận tin theo"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 55,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Tôn giáo có nguồn gốc từ các yếu tố:",
+      "options": {
+        "A": "Kinh tế - xã hội, ý thức và hành vi.",
+        "B": "Chính trị xã hội, tinh thần và tâm lý.",
+        "C": "Kinh tế - xã hội, nhận thức và tâm lý.",
+        "D": "Chính trị - xã hội, kinh tế và tinh thần."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 56,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Tôn giáo có những tính chất gì?",
+      "options": {
+        "A": "Tính lịch sử, tính quần chúng, tính chính trị.",
+        "B": "Tính kế thừa, tính phát triển, tính hoàn thiện.",
+        "C": "Tính chọn lọc, tính bổ sung, tính phát triển.",
+        "D": "Tính kế thừa, tính xây dựng, tính phục vụ."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 57,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những quan điểm của Chủ nghĩa Mác – LêNin về giải quyết vấn đề tôn giáo trong cách mạng XHCN là:",
+      "options": {
+        "A": "Quán triệt quan điểm tôn trọng luật pháp.",
+        "B": "Quán triệt quan điểm lịch sử cụ thể.",
+        "C": "Quán triệt quan điểm tôn trọng quần chúng.",
+        "D": "Quán triệt quan điểm tôn trọng giáo lý."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 58,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nội dung cốt lõi của công tác tôn giáo ở Việt Nam là:",
+      "options": {
+        "A": "Vận động quần chúng sống “kính chúa yêu nước”.",
+        "B": "Vận động quần chúng sống “phúc âm trong lòng dân tộc”.",
+        "C": "Vận động quần chúng sống “tốt đời, đẹp đạo”.",
+        "D": "Vận động quần chúng sống “từ bi, bác ái”."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 59,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan điểm chính sách về dân tộc của Đảng, Nhà nước ta:",
+      "options": {
+        "A": "Phát triển kinh tế, chăm lo đời sống vật chất, tinh thần của các dân tộc.",
+        "B": "Thực hiện bình đẳng, đoàn kết, tương trợ giữa các dân tộc, tạo mọi điều kiện để phát triển văn minh, tiến bộ, gắn bó mật thiết với sự phát triển chung của cộng đồng các dân tộc Việt Nam.",
+        "C": "Chống kỳ thị, hẹp hòi, chia rẻ dân tộc.",
+        "D": "Chống lợi dụng vấn đề dân tộc để gây mất ổn định đất nước."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 60,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Quan điểm chính sách về tôn giáo của Đảng, Nhà nước ta",
+      "options": {
+        "A": "Tôn giáo còn tồn tại lâu dài, là nhu cầu của một bộ phận nhân dân.",
+        "B": "Tôn giáo có những giá trị văn hóa, đạo đức tích cực, phù hợp với xã hội mới.",
+        "C": "Đồng bào tôn giáo là một bộ phận quan trọng của khối đại đoàn kết dân tộc",
+        "D": "Cả 03 ý trên đều đúng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 61,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Một trong những giải pháp nâng cao nhận thức xây dựng khối đại đoàn kết dân tộc",
+      "options": {
+        "A": "Tạo mọi điều kiện cho đồng bào các dân tộc, các tôn giáo thực hiện tốt nghĩa vụ của mình đối với đất nước",
+        "B": "Chăm lo nâng cao đời sống vật chất tinh thần của đồng bào các dân tộc, các tôn giáo.",
+        "C": "Chú trọng công tác giáo dục thuyết phục đối với các già làng, trưởng bản, chức sắc tôn giáo.",
+        "D": "Kịp thời phát hiện, ngăn chặn đối phó có hiệu quả đối với những lực lượng phản động."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 62,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Nhận định nào sau đây là chính xác?",
+      "options": {
+        "A": "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển cao.",
+        "B": "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển còn hạn chế.",
+        "C": "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển không đều.",
+        "D": "Các dân tộc ở nước ta có quy mô dân số và trình độ phát triển đồng đều."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 63,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, giải quyết vấn đề dân tộc",
+      "options": {
+        "A": "vừa là quan điểm, vừa là phương châm của Nhà nước vô sản.",
+        "B": "vừa là nhiệm vụ, vừa là phương thức của Nhà nước xã hội chủ nghĩa.",
+        "C": "vừa là mục tiêu, vừa là động lực của cách mạng xã hội chủ nghĩa.",
+        "D": "vừa là quan điểm, vừa là mục tiêu của Nhà nước xã hội chủ nghĩa."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 64,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Luật Tín ngưỡng, tôn giáo được Quốc hội khóa XIV thông qua vào ngày nào?",
+      "options": {
+        "A": "18-11-2016.",
+        "B": "18-12-2016.",
+        "C": "19-11-2016.",
+        "D": "19-12-2016."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 65,
+      "set": "lan1",
+      "sourceLabel": "Ôn tập lần 1",
+      "sourceQuestionNumber": null,
+      "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, giải quyết vấn đề tôn giáo trong cách mạng xã hội chủ nghĩa cần:",
+      "options": {
+        "A": "tuyệt đối không được bỏ qua vấn đề tôn giáo.",
+        "B": "tuyệt đối không được đưa một tôn giáo trở thành quốc giáo.",
+        "C": "tuyệt đối không được thỏa hiệp, bắt tay với các tôn giáo.",
+        "D": "tuyệt đối không được sử dụng mệnh lệnh hành chính cưỡng chế, tuyên chiến, xoá bỏ tôn giáo."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 66,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 1,
+      "question": "Quan điểm cơ bản nào sau đây của Đảng về bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng?",
+      "options": {
+        "A": "Bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng là bảo vệ Đảng, Nhà nước, nhân dân và chế độ xã hội chủ nghĩa.",
+        "B": "Bảo vệ an ninh chính trị, an ninh kinh tế, an ninh tư tưởng văn hóa và an ninh xã hội.",
+        "C": "Bảo vệ đường lối của Đảng, làm thất bại chiến lược “Diễn biến hòa bình” của các thế lực thù địch.",
+        "D": "Cả 03 đáp án trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 67,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 2,
+      "question": "Một trong những nhiệm vụ bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng?",
+      "options": {
+        "A": "Tiếp tục đổi mới và nâng cao chất lượng công tác giáo dục, bồi dưỡng kiến thức về bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng.",
+        "B": "Đấu tranh làm thất bại âm mưu, thủ đoạn “Diễn biến hòa bình” trên các lĩnh vực chính trị, kinh tế, văn hóa tư tưởng.",
+        "C": "Tuyên truyền giáo dục cho mọi tầng lớp nhân dân lao động hiểu rõ âm mưu, thủ đoạn của các thế lực thù địch để chống phá Việt Nam.",
+        "D": "Xây dựng lực lượng vũ trang nhân dân cách mạng chính quy, tinh nhuệ, từng bước hiện đại."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 68,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 3,
+      "question": "Nhiệm vụ nào sau đây nhằm bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng?",
+      "options": {
+        "A": "Tiếp tục đổi mới và nâng cao chất lượng công tác giáo dục, bồi dưỡng kiến thức về bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng",
+        "B": "Kết hợp phát triển kinh tế - xã hội với việc tăng cường bảo vệ an ninh chính trị, văn hóa tư tưởng trên cơ sở phát huy mọi tiềm năng của đất nước",
+        "C": "Tăng cường đổi mới và nâng cao chất lượng công tác hội nhập quốc tế về bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng.",
+        "D": "Cả 03 đáp án trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 69,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 4,
+      "question": "Có mấy giải pháp cơ bản vệ an ninh chính trị, kinh tế, văn hóa tư tưởng?",
+      "options": {
+        "A": "03 giải pháp.",
+        "B": "04 giải pháp.",
+        "C": "05 giải pháp",
+        "D": "06 giải pháp."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 70,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 5,
+      "question": "Một trong những giải pháp cơ bản vệ an ninh chính trị, kinh tế, văn hóa tư tưởng?",
+      "options": {
+        "A": "Quan tâm chỉ đạo và tổ chức công tác giáo dục chính trị, tư tưởng, truyền thống; khơi dậy tinh thần dân tộc, đề cao văn hóa dân tộc, đạo đức, lối sống lành mạnh của người Việt Nam.",
+        "B": "Quan tâm chỉ đạo và tổ chức thường xuyên công tác tuyên truyền cho thế hệ trẻ nhận thức rõ âm mưu, thủ đoạn “Diễn biến hòa bình” của các thế lực thù địch.",
+        "C": "Quan tâm chỉ đạo và tổ chức tuyên truyền cho học sinh, sinh viên về các đường lối, quan điểm của Đảng về bảo vệ an ninh, chính trị, kinh tế, văn hóa tư tưởng.",
+        "D": "Quan tâm chỉ đạo đẩy mạnh phong trào “Toàn dân bảo vệ an ninh Tổ quốc”."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 71,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 6,
+      "question": "Bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng là nhiệm vụ?",
+      "options": {
+        "A": "Là nhiệm vụ chiến lược vừa thường xuyên lâu dài, vừa khẩn trương cấp bách.",
+        "B": "Là nhiệm vụ chính trị, trọng tâm, cấp bách.",
+        "C": "Là nhiệm vụ cơ bản, thườn xuyên.",
+        "D": "Là nhiệm vụ chính trị hàng đầu, cấp bách."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 72,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 7,
+      "question": "Tiếp tục đổi mới và nâng cao chất lượng công tác giáo dục, bồi dưỡng kiến thức về bảo vệ an ninh chính trị, kinh tế, văn hóa tư tưởng là một trong những …?",
+      "options": {
+        "A": "Cơ sở Lý luận.",
+        "B": "Nhiệm vụ.",
+        "C": "Quan điểm.",
+        "D": "Giải pháp."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 73,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 8,
+      "question": "“Ngày hội toàn dân bảo vệ an ninh tổ quốc” là ngày tháng nào?",
+      "options": {
+        "A": "Ngày 22/12.",
+        "B": "Ngày 19/8.",
+        "C": "Ngày 19/12.",
+        "D": "Ngày 20/11."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 74,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 9,
+      "question": "Lời dạy: “Giữ gìn trật tự, trị an tốt thì dân mới an cư lạc nghiệp. Muốn giữ gìn trật tự, an ninh tốt, phải dựa vào nhân dân để ngăn ngừa bọn làm trái phép ” là của ai?",
+      "options": {
+        "A": "Hồ Chí Minh.",
+        "B": "Võ Nguyên Giáp.",
+        "C": "Tôn Đức Thắng.",
+        "D": "Lê Duẩn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 75,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 10,
+      "question": "Một trong những mục đích của chiến tranh nhân dân Việt Nam là;",
+      "options": {
+        "A": "Bảo vệ vững chắc độc lập chủ quyền thống nhất toàn vẹn lãnh thổ.",
+        "B": "Bảo vệ Đảng, Nhà nước, nhân dân và chế độ xã hội chủ nghĩa.",
+        "C": "Bảo vệ lợi ích quốc gia dân tộc.",
+        "D": "Tất cả đều đúng"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 76,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 11,
+      "question": "Một trong những âm mưu, thủ đoạn chủ yếu của kẻ thù khi xâm lược nước ta là:",
+      "options": {
+        "A": "Đánh nhanh, thắng nhanh.",
+        "B": "Đánh chắc, tiến chắc.",
+        "C": "Đánh lâu dài.",
+        "D": "Tiến công từng bước."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 77,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 12,
+      "question": "Đối tượng của chiến tranh nhân dân bảo vệ Tổ quốc Việt Nam XHCN là:",
+      "options": {
+        "A": "Chủ nghĩa đế quốc và chủ nghĩa ly khai.",
+        "B": "Chủ nghĩa đế quốc và các thế lực phản động.",
+        "C": "Các thế lực phản cách mạng trong và ngoài nước.",
+        "D": "Chủ nghĩa khủng bố quốc tế"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 78,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 19,
+      "question": "Tiến hành chiến tranh xâm lược nước ta, khó khăn cơ bản của địch là:",
+      "options": {
+        "A": "Phải đương đầu với một dân tộc có truyền thống kiên cường bất khuất chống giặc ngoại xâm.",
+        "B": "Tiến hành một cuộc chiến tranh phi nghĩa sẽ bị thế giới lên án.",
+        "C": "Phải tác chiến trong điều kiện địa hình, thời tiết phức tạp.",
+        "D": "Tất cả đều đúng."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 79,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 13,
+      "question": "Tiến hành chiến tranh xâm lược kẻ thù có điểm mạnh?",
+      "options": {
+        "A": "Có ưu thế tuyệt đối về quân sự, kinh tế, khoa học quân sự.",
+        "B": "Được sự giúp sức của nhiều nước đồng minh.",
+        "C": "Được huấn luyện cơ bản, trang bị vũ khí hiện đại.",
+        "D": "Có nhiều kinh nghiệm trong chiến tranh xâm lược."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 80,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 14,
+      "question": "Một trong những đặc điểm của chiến tranh nhân dân Việt Nam bảo vệ Tổ quốc là:",
+      "options": {
+        "A": "Diễn ra khẩn trương quyết liệt ngay từ đầu.",
+        "B": "Diễn ra với tính chất phức tạp kéo dài.",
+        "C": "Diễn ra trong bối cảnh quốc tế có nhiều thuận lợi cho chúng ta.",
+        "D": "Diễn ra trong điều kiện đất nước còn gặp nhiều khó khăn."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 81,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 15,
+      "question": "Chiến tranh nhân dân bảo vệ Tổ quốc của nhân dân ta có mấy tính chất?",
+      "options": {
+        "A": "Có 6 tính chất.",
+        "B": "Có 5 tính chất.",
+        "C": "Có 4 tính chất.",
+        "D": "Có 3 tính chất"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 82,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 16,
+      "question": "Quan điểm thực hiện toàn dân đánh giặc trong chiến tranh nhân dân bảo vệ Tổ quốc có ý nghĩa:",
+      "options": {
+        "A": "Là điều kiện để mỗi người dân được tham gia đánh giặc, giữ nước.",
+        "B": "Là điều kiện để phát huy cao nhất yếu tố con người trong chiến tranh.",
+        "C": "Là điều kiện phát huy cao nhất sức mạnh tổng hợp trong cuộc chiến tranh.",
+        "D": "Là điều kiện để thực hiện đánh giặc rộng khắp."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 83,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 17,
+      "question": "Có mấy quan điểm chính của Đảng ta về chiến tranh nhân dân:",
+      "options": {
+        "A": "Có 5 quan điểm.",
+        "B": "Có 4 quan điểm.",
+        "C": "Có 6 quan điểm.",
+        "D": "Có 7 quan điểm."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 84,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 18,
+      "question": "Theo quan điểm của Đảng ta, yếu tố quyết định thắng lợi trên chiến trường là:",
+      "options": {
+        "A": "Vũ khí trang thiết bị hiện đại.",
+        "B": "Vũ khí hiện đại, nghệ thuật tác chiến cao.",
+        "C": "Con người và vũ khí, con người là quyết định nhất.",
+        "D": "Vũ khí hiện đại và người chỉ huy giỏi."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 85,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 19,
+      "question": "Một trong những nội dung chủ yếu của chiến tranh nhân dân là:",
+      "options": {
+        "A": "Tổ chức thế trận toàn dân đánh giặc.",
+        "B": "Tổ chức thế trận đánh giặc của các lực lượng vũ trang nhân dân.",
+        "C": "Tổ chức thế trận chiến tranh nhân dân.",
+        "D": "Tổ chức thế trận phòng thủ của chiến tranh nhân dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 86,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 20,
+      "question": "Tổ chức lực lượng trong chiến tranh nhân dân là:",
+      "options": {
+        "A": "Lực lượng chiến tranh nhân dân là toàn dân đánh giặc, đánh giặc toàn diện lấy lực lượng vũ trang nhân dân ba thứ quân làm nòng cốt;",
+        "B": "Lực lượng toàn dân được tổ chức chặt chẽ thành lực lượng quần chúng rộng rãi và lực lượng quân sự;",
+        "C": "Lực lượng vũ trang nhân dân được xây dựng vững mạnh toàn diện, coi trọng cả số lượng và chất lượng trong đó lấy chất lượng là chính, lấy xây dựng chính trị làm cơ sở.",
+        "D": "Cả 03 đáp án trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 87,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 21,
+      "question": "Lực lượng vũ trang nhân dân của Việt Nam gồm",
+      "options": {
+        "A": "Quân đội, công an, dân quân tự vệ.",
+        "B": "Bộ đội thường trực, lực lượng dự bị, dân quân tự vệ.",
+        "C": "Bộ đội chủ lực, bộ đội địa phương, dân quân tự vệ.",
+        "D": "Bộ đội chủ lực, bộ đội địa phương, bộ đội biên phòng"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 88,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 22,
+      "question": "Điểm mạnh cơ bản của địch khi tiến hành chiến tranh xâm lược Việt Nam là:",
+      "options": {
+        "A": "Sử dụng biện pháp phi vũ trang để lừa bịp dư luận.",
+        "B": "Tiến công VN theo học thuyết tác chiến \"Không - Bộ - Biển\".",
+        "C": "Thực hiện \"đánh nhanh, giải quyết nhanh\".",
+        "D": "Có thể cấu kết được với lực lượng phản động nội địa."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 89,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 23,
+      "question": "Trong chiến tranh nhân dân kết hợp sức mạnh dân tộc với sức mạnh thời đại nhằm:",
+      "options": {
+        "A": "Đoàn kết mở rộng quan hệ, tranh thủ sự ủng hộ của thế giới.",
+        "B": "Tăng cường đấu tranh với các lực lượng phản động.",
+        "C": "Nhận thức kịp thời về tình hình thế giới.",
+        "D": "Tranh thủ sự ủng hộ mọi mặt của các nước xã hội chủ nghĩa."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 90,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 24,
+      "question": "Nhận định nào sau đây KHÔNG đúng:",
+      "options": {
+        "A": "Để đi đến thắng lợi, nhân dân ta vẫn phải tiến hành chiến tranh nhân dân, toàn dân, toàn diện.",
+        "B": "Trong chiến tranh nhân dân, Việt Nam phải vừa kháng chiến, vừa duy trì và đẩy mạnh sản xuất.",
+        "C": "Đi đôi với đấu tranh quân sự trên chiến trường, Việt Nam phải kịp thời trấn áp mọi âm mưu và hành động phá hoại của địch ở hậu phương.",
+        "D": "Chiến tranh nhân dân Việt Nam có đặc điểm là hiện đại về vũ khí, trang thiết bị, tri thức và nghệ thuật quân sự."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 91,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 25,
+      "question": "Tiến hành chiến tranh toàn diện phải kết hợp chặt chẽ giữa:",
+      "options": {
+        "A": "Thế trận chiến tranh với lực lượng chiến tranh.",
+        "B": "Chống địch tấn công bằng biện pháp phi vũ trang với bạo loạn lật đổ từ bên trong.",
+        "C": "Đấu tranh quân sự, chính trị, ngoại giao, kinh tế, văn hóa và tư tưởng.",
+        "D": "Chống bạo loạn lật đổ với các hoạt động phá hoại khác."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 92,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 26,
+      "question": "Nhận định nào sau đây đúng:",
+      "options": {
+        "A": "Chiến tranh nhân dân đòi hỏi sự nghiên cứu để phát triển vũ khí mới.",
+        "B": "Chiến tranh nhân dân bảo vệ tổ quốc Việt Nam XHCN áp dụng chiến thuật “lấy ít đánh nhiều”, “lấy nhỏ đánh lớn”.",
+        "C": "Chiến tranh nhân dân Việt Nam chỉ phù hợp với vũ khí thông thường.",
+        "D": "Trong tương lai, chiến tranh bằng vũ khí công nghệ cao sẽ thay thế chiến tranh nhân dân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 93,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 27,
+      "question": "Lực lượng vũ trang nhân dân Việt Nam là?",
+      "options": {
+        "A": "Là các tổ chức vũ trang và bán vũ trang của nhân dân Việt Nam.",
+        "B": "Là quân đội nhân dân Việt Nam.",
+        "C": "Là công an nhân dân Việt Nam.",
+        "D": "Là quân đội và công an."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 94,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 28,
+      "question": "Có mấy đặc điểm liên quan đến xây dựng lực lượng vũ trang Việt Nam?",
+      "options": {
+        "A": "Có 3 đặc điểm.",
+        "B": "Có 4 đặc điểm.",
+        "C": "Có 5 đặc điểm.",
+        "D": "Có 6 đặc điểm."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 95,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 29,
+      "question": "Đảng lãnh đạo lực lượng vũ trang nhân dân theo nguyên tắc?",
+      "options": {
+        "A": "Trực tiếp, tuyệt đối và toàn diện.",
+        "B": "Tuyệt đối, trực tiếp về mọi mặt.",
+        "C": "Tuyệt đối, toàn diện, lãnh đạo về chính trị là quyết định.",
+        "D": "Tuyệt đối, toàn diện trên mọi lĩnh vực."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 96,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 30,
+      "question": "Một trong những quan điểm của Đảng về xây dựng lực lượng vũ trang nhân dân?",
+      "options": {
+        "A": "Phát huy nội lực kết hợp sức mạnh thời đại.",
+        "B": "Độc lập tự chủ để phát triển lực lượng vũ trang nhân dân.",
+        "C": "Tự lực, tự cường xây dựng lực lượng vũ trang nhân dân.",
+        "D": "Phát huy truyền thống dân tộc để xây dựng lực lượng vũ trang nhân dân"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 97,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 31,
+      "question": "Một trong những quan điểm xây dựng lực lượng vũ trang nhân dân (LLVTND) là:",
+      "options": {
+        "A": "Xây dựng LLVTND lấy chất lượng là trọng tâm , lấy chính trị làm chủ yếu.",
+        "B": "Xây dựng LLVTND lấy chất lượng là chính, lấy xây dựng chính trị làm cơ sở.",
+        "C": "Xây dựng LLVTND toàn diện cả về số lượng và chất lượng.",
+        "D": "Xây dựng LLVTND toàn diện, tập trung xây dựng quân đội."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 98,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 32,
+      "question": "Quan điểm, nguyên tắc cơ bản nhất trong xây dựng LLVTND là;",
+      "options": {
+        "A": "Tự lực tự cường xây dựng LLVTND.",
+        "B": "Xây dựng LLVT lấy chất lượng là chính, lấy xây dựng chính trị làm cơ sở.",
+        "C": "Giữ vững và tăng cường sự lãnh đạo của Đảng cộng sản Việt Nam.",
+        "D": "Đảm bảo cho LLVT luôn trong tư thế sẵn sàng chiến đấu"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 99,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 33,
+      "question": "Xây dựng quân đội từng bước hiện đại nhằm:",
+      "options": {
+        "A": "Nhằm đảm bảo cơ động cho LLVT.",
+        "B": "Nhằm nâng cao sức mạnh chiến đấu cho quân đội.",
+        "C": "Bảo đảm cho LLVT giành thắng lợi.",
+        "D": "Đảm bảo cho LLVT hoàn thành nhiệm vụ được giao."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 100,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 34,
+      "question": "Một trong những phương hướng xây dựng LLVT là:",
+      "options": {
+        "A": "Xây dựng lực lượng vũ trang 3 thứ quân  theo hướng vững mạnh, đáp ứng tình hình mới.",
+        "B": "Xây dựng lực lượng vũ trang theo hướng chính quy, thống nhất, hiện đại.",
+        "C": "Xây dựng lực lượng vũ trang  theo hướng cách mạng, chính quy, tinh nhuệ. hiện đại.",
+        "D": "Xây dựng lực lượng vũ trang theo hướng chính quy, hiện đại sẵn sàng chiến đấu cao"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 101,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 35,
+      "question": "Một trong những biện pháp chủ yếu trong xây dựng LLVTND là:",
+      "options": {
+        "A": "Từng bước giải quyết yêu cầu về vũ khí cho LLVT nhân dân.",
+        "B": "Từng bước trang bị vũ khí, phương tiện hiện đại cho LLVTND.",
+        "C": "Từng bước giải quyết yêu cầu về vũ khí, trang bị kỹ thuật cho LLVTND.",
+        "D": "Từng bước đổi mới yêu cầu vũ khí hiện đại cho LLVTND"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 102,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 36,
+      "question": "Một trong những biện pháp xây dựng lực lượng vũ trang nhân dân Việt Nam",
+      "options": {
+        "A": "Nâng cao huấn luyên, giáo dục, đẩy mạnh đối ngoại quốc phòng an ninh",
+        "B": "Nâng cao giáo dục chính trị, tư tưởng, phát triển khoa học công nghệ",
+        "C": "Nâng cao huấn luyên, giáo dục, phối hợp hoạt đông giữa các lực lượng vũ trang",
+        "D": "Nâng cao huấn luyên, giáo dục, xây dựng và phát triển khoa học quân sự, khoa học công an"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 103,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 37,
+      "question": "Có mấy biện pháp chủ yếu xây dựng lực lượng vũ trang nhân dân hiện nay:",
+      "options": {
+        "A": "03 biện pháp.",
+        "B": "07 biện pháp.",
+        "C": "05 biện pháp.",
+        "D": "04 biện pháp"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 104,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 38,
+      "question": "Yếu tố nào sau đây quyết định nhất đến sức mạnh của LLVT:",
+      "options": {
+        "A": "Chính trị tinh thần.",
+        "B": "Kinh tế.",
+        "C": "Vũ khí trang bị.",
+        "D": "Chỉ huy tác chiến"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 105,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 39,
+      "question": "Tìm câu trả lời sai: Lực lượng vũ trang nhân dân Việt Nam là lực lượng nòng cốt của:",
+      "options": {
+        "A": "Nền quốc phòng toàn dân.",
+        "B": "Đấu tranh phòng chống tội phạm.",
+        "C": "Chiến tranh nhân dân.",
+        "D": "Nền an ninh nhân dân."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 106,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 40,
+      "question": "Tìm câu trả lời đúng về tổ chức vũ trang đầu tiên, được coi là cội nguồn của lực lượng vũ trang nhân dân Việt Nam.",
+      "options": {
+        "A": "Đội Tự vệ đỏ.",
+        "B": "Du kích Ba Tơ.",
+        "C": "Du kích Bắc Sơn.",
+        "D": "Cứu quốc quân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 107,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 41,
+      "question": "Chọn từ thích hợp điền vào chỗ còn thiếu trong câu sau: \"Xây dựng lực lượng vũ trang nhân dân phải đảm bảo luôn trong tư thế......\"",
+      "options": {
+        "A": "Hành quân chiến đấu.",
+        "B": "Sẵn sàng chiến thắng.",
+        "C": "Sẵn sàng chiến đấu.",
+        "D": "Chiến đấu kiên cường."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 108,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 42,
+      "question": "Chọn câu trả lời sai về quan điểm, nguyên tắc cơ bản trong xây dựng lực lượng vũ trang nhân dân ta hiện nay:",
+      "options": {
+        "A": "Giữ vững và tăng cường sự lãnh đạo của Đảng đối với lực lượng",
+        "B": "Bảo đảm lực lượng vũ trang luôn trong tư thế sẵn sàng chiến đấu vũ trang nhân dân.",
+        "C": "Xây dựng lực lượng vũ trang nhân dân lấy chất lượng là chính, lấy xây dựng quân sự làm cơ sở.",
+        "D": "Tự lực, tự cường xây dựng lực lượng vũ trang nhân dân."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 109,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 43,
+      "question": "Lực lượng vũ trang nhân dân trong bảo vệ tổ quốc có vị trí:",
+      "options": {
+        "A": "Là lực lượng xung kích trong các hoạt động quân sự.",
+        "B": "Là lực lượng nòng cốt của quốc phòng toàn dân và chiến tranh nhân dân.",
+        "C": "Là lực lượng chủ yếu của sự nghiệp bảo vệ tổ quốc.",
+        "D": "Là lực lượng quyết định của sự nghiệp bảo vệ tổ quốc."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 110,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 44,
+      "question": "Chọn cụm từ còn thiếu trong câu để làm rõ: \"Quan điểm cơ bản của Đảng xây dựng lực lượng vũ trang nhân dân lấy xây dựng… làm cơ sở\".",
+      "options": {
+        "A": "Quân sự.",
+        "B": "Hậu cần, tài chính.",
+        "C": "Chính trị.",
+        "D": "Nghệ thuật quân sự"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 111,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 45,
+      "question": "Phương hướng xây dựng lực lượng dự bị động viên là:",
+      "options": {
+        "A": "Có số lượng đông, chất lượng cao, sẵn sàng động viên khi cần thiết.",
+        "B": "Hùng hậu, huấn luyện và quản lý tốt, đảm bảo khi cần có thể động viên nhanh theo kế hoạch.",
+        "C": "Luôn trong tư thế sẵn sàng chiến đấu.",
+        "D": "Phối hợp chặt chẽ với lực lượng thường trực và dân quân tự vệ."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 112,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 46,
+      "question": "Xây dựng lực lượng vũ trang nhân dân phải đảm bảo luôn trong tư thế sẵn sàng chiến đấu vì:",
+      "options": {
+        "A": "Đó là nhiệm vụ chủ yếu của lực lượng vũ trang nhân dân.",
+        "B": "Ngày nay kẻ địch đang luôn tìm cách phá hoại ta.",
+        "C": "Đó là chức năng, nhiệm vụ cơ bản, thường xuyên của lực lượng vũ trang nhân dân.",
+        "D": "Đó là yêu cầu của sự nghiệp cách mạng hiện nay."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 113,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 47,
+      "question": "Điền vào (…) để hoàn chỉnh nội dung: Trong mối quan hệ giữa kinh tế và quốc phòng thì yếu tố … suy đến cùng quyết định đến quốc phòng và an ninh?",
+      "options": {
+        "A": "Kinh tế.",
+        "B": "Văn hóa.",
+        "C": "Khoa học.",
+        "D": "Ngoại giao."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 114,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 48,
+      "question": "Kinh tế và quốc phòng có mối quan hệ chặt chẽ và tác động qua lại lẫn nhau, trong đó lĩnh vực nào sau đây giữ vai trò quyết định?",
+      "options": {
+        "A": "Kinh tế.",
+        "B": "Chính trị.",
+        "C": "Văn hóa.",
+        "D": "Quốc phòng."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 115,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 49,
+      "question": "Một trong những nội dung của kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường quốc phòng và an ninh?",
+      "options": {
+        "A": "Kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường quốc phòng và an ninh trong phát triển các vùng lãnh thổ.",
+        "B": "Bồi dưỡng nâng cao kiến thức, kinh nghiệm kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường quốc phòng và an ninh cho các đối tượng.",
+        "C": "Tăng cường sự lãnh đạo của Đảng và hiệu lực quản lý Nhà nước của chính quyền các cấp trong thực hiện kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường quốc phòng và an ninh.",
+        "D": "Xây dựng chiến lược tổng thể kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường quốc phòng và an ninh trong thời kỳ mới."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 116,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 50,
+      "question": "Trong xây dựng các công trình quốc phòng, quân sự, phòng thủ dân sự phải bảo đảm tính…?",
+      "options": {
+        "A": "Cạnh tranh.",
+        "B": "Thị trường.",
+        "C": "Lưỡng dụng (vừa kinh tế vừa quốc phòng)",
+        "D": "Thẩm mỹ"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 117,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 51,
+      "question": "Giải pháp bồi dưỡng nâng cao kiến thức, kinh nghiệm kết hợp phát triển kinh tế - xã hội với tăng cường, củng cố quốc phòng và an ninh được xác định cho đối tượng nào?",
+      "options": {
+        "A": "Toàn dân, trước hết tập trung vào đội ngũ cán bộ chủ trì các cấp, các bộ, ngành, đoàn thể.",
+        "B": "Đảng viên, đoàn viên.",
+        "C": "Cán bộ, chiến sỹ LLVT.",
+        "D": "Sinh viên, học sinh."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 118,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 52,
+      "question": "Kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường củng cố quốc phòng và an ninh trên từng vùng lãnh thổ, trên các địa bàn chiến lược, biên giới, biển, đảo, khu kinh tế, khu công nghiệp trọng điểm. Được xác định trong…?",
+      "options": {
+        "A": "Văn kiện Đại hội đại biểu Đảng toàn quốc lần thứ X.",
+        "B": "Văn kiện Đại hội đại biểu Đảng toàn quốc lần thứ XI.",
+        "C": "Văn kiện Đại hội đại biểu Đảng toàn quốc lần thứ XII.",
+        "D": "Văn kiện Đại hội đại biểu Đảng toàn quốc lần thứ XIII."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 119,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 53,
+      "question": "Tăng cường sự lãnh đạo của Đảng và hiệu lực quản lý nhà nước của chính quyền các cấp trong thực hiện kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường củng cố quốc phòng và an ninh. Được xác định là một trong những…?",
+      "options": {
+        "A": "Cơ sở lí luận.",
+        "B": "Nội dung.",
+        "C": "Giải pháp.",
+        "D": "Cơ sở thực tiễn."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 120,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 54,
+      "question": "Nội dung kết hợp phát triển kinh tế - xã hội với tăng cường, củng cố quốc phòng và an ninh với đối ngoại ở nước ta hiện nay có mấy nội dung?",
+      "options": {
+        "A": "03 nội dung.",
+        "B": "05 nội dung.",
+        "C": "07 nội dung",
+        "D": "08 nội dung."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 121,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 55,
+      "question": "Một trong những nội dung kết hợp phát triển kinh tế - xã hội với tăng cường, củng cố quốc phòng và an ninh với đối ngoại ở nước ta hiện nay?",
+      "options": {
+        "A": "Kết hợp phát triển kinh tế - xã hội với tăng cường, củng cố quốc phòng và an ninh trong hoạt động đối ngoại.",
+        "B": "Tăng cường kêu gọi đầu tư, viện trợ kinh tế.",
+        "C": "Tăng cường cấp phép các dự án đầu tư nước ngoài.",
+        "D": "Tăng cường liên kết đầu tư, chuyển giao công nghệ hiện đại."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 122,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 56,
+      "question": "Có bao nhiêu giải pháp chủ yếu thực hiện kết hợp phát triển kinh tế - xã hội với tăng cường, củng cố quốc phòng và an ninh ở Việt Nam hiện nay?",
+      "options": {
+        "A": "03 giải pháp.",
+        "B": "04 giải pháp.",
+        "C": "05 giải pháp.",
+        "D": "06 giải pháp."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 123,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 57,
+      "question": "Kế sách “ngụ binh ư nông”. Được thực hiện đầu tiên ở nước ta vào triều đại nào?",
+      "options": {
+        "A": "Nhà Đinh.",
+        "B": "Nhà Tiền Lê.",
+        "C": "Nhà Lý.",
+        "D": "Nhà Hậu Lê."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 124,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 58,
+      "question": "Một trong những cơ sở lý luận của sự kết hợp kinh tế với quốc phòng - an ninh là:",
+      "options": {
+        "A": "Kinh tế quyết định việc cung ứng vật chất cho quốc phòng - an ninh.",
+        "B": "Kinh tế quyết định việc cung cấp số lượng, chất lượng nguồn nhân lực cho quốc phòng - an ninh.",
+        "C": "Kinh tế quyết định nguồn gốc ra đời, sức mạnh của quốc phòng an ninh.",
+        "D": "Kinh tế quyết định việc cung cấp kỹ thuật, công nghệ cho quốc phòng - an ninh."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 125,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 59,
+      "question": "Một trong những cơ sở lý luận của sự kết hợp kinh tế và quốc phòng - an ninh là:",
+      "options": {
+        "A": "Quốc phòng an ninh tạo ra cơ sở vật chất xây dựng kinh tế.",
+        "B": "Quốc phòng an ninh tạo ra những biến động kích thích kinh tế.",
+        "C": "Quốc phòng an ninh và kinh tế có quan hệ, tác động qua lại lẫn nhau.",
+        "D": "Quốc phòng an ninh phụ thuộc vào kinh tế."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 126,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 60,
+      "question": "“Động vi binh tĩnh vi dân” nghĩa là:",
+      "options": {
+        "A": "Khi đất nước hoà bình làm người lính sẵn sàng chiến đấu.",
+        "B": "Khi đất nước chiến tranh làm người dân phát triển kinh tế.",
+        "C": "Khi đất nước có chiến tranh hoặc bình yên đều phải làm người dân xây dựng, phát triển kinh tế.",
+        "D": "Khi đất nước có chiến tranh làm người lính, đất nước bình yên làm người dân phát triển xây dựng kinh tế."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 127,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 61,
+      "question": "Về kết hợp kinh tế với quốc phòng - an ninh trong lâm nghiệp cần tập trung:",
+      "options": {
+        "A": "Đẩy mạnh phát triển trồng rừng gắn với công tác định canh định cư xây dựng các cơ sở chính trị.",
+        "B": "Đẩy mạnh khai thác, trồng rừng gắn với công tác định canh định cư xây dựng các tổ chức xã hội.",
+        "C": "Đẩy mạnh khai thác lâm sản, phát triển hệ thống giao thông, xây dựng các đoàn thể.",
+        "D": "Đẩy mạnh xóa đói giảm nghèo gắn với công tác luân chuyển dân cư, xây dựng cơ sở chính trị."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 128,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 62,
+      "question": "Phong trào nào sau đây không phải là kết hợp kinh tế với quốc phòng?",
+      "options": {
+        "A": "Vừa kháng chiến vừa kiến quốc.",
+        "B": "“Xây dựng làng kháng chiến”.",
+        "C": "Nông dân “tay súng, tay cày\".",
+        "D": "Học sinh, sinh viên “xếp bút nghiên lên đường ...”."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 129,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 63,
+      "question": "Trong mối quan hệ giữa kinh tế và quốc phòng thì cách diễn đạt nào sau đây đúng nhất?",
+      "options": {
+        "A": "Kinh tế quyết định quốc phòng, còn quốc phòng tác động trở lại kinh tế.",
+        "B": "Quốc phòng quyết định kinh tế, còn kinh tế tác động trở lại quốc phòng,",
+        "C": "Quốc phòng quyết định kinh tế, kinh tế quyết định quốc phòng.",
+        "D": "Kinh tế chi phối quốc phòng, quốc phòng chi phối kinh tế."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 130,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 64,
+      "question": "Trong mối quan hệ giữa kinh tế và quốc phòng thì cách diễn đạt nào sau đây đúng nhất?",
+      "options": {
+        "A": "Kinh tế quyết định quốc phòng, còn quốc phòng tác động trở lại kinh tế.",
+        "B": "Quốc phòng quyết định kinh tế, còn kinh tế tác động trở lại quốc phòng,",
+        "C": "Quốc phòng quyết định kinh tế, kinh tế quyết định quốc phòng.",
+        "D": "Kinh tế chi phối quốc phòng, quốc phòng chi phối kinh tế."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 131,
+      "set": "lan2",
+      "sourceLabel": "Ôn tập lần 2",
+      "sourceQuestionNumber": 65,
+      "question": "Trong kháng chiến chống thực dân Pháp, để thực hiện tốt sự kết hợp phát triển kinh tế, văn hóa, xã hội với tăng cường củng cố quốc phòng và an ninh. Đảng ta đã đề ra một trong những chủ trương là?",
+      "options": {
+        "A": "Vừa kháng chiến, vừa kiến quốc.",
+        "B": "Vừa đánh, vừa đàm.",
+        "C": "Thóc không thiếu một cân, quân không thiếu một người.",
+        "D": "Tất cả cho tiền tuyến."
+      },
+      "answer": "A"
+    }
+  ]
+}
