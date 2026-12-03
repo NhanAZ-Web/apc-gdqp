@@ -294,6 +294,31 @@
             top: 20px;
             max-height: calc(100vh - 40px);
             overflow-y: auto;
+            scrollbar-color: rgba(25, 62, 106, 0.4) transparent;
+            scrollbar-width: thin;
+        }
+
+        .quiz-sidebar::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .quiz-sidebar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .quiz-sidebar::-webkit-scrollbar-thumb {
+            border-radius: 999px;
+            background: rgba(25, 62, 106, 0.4);
+        }
+
+        .quiz-sidebar::-webkit-scrollbar-thumb:hover {
+            background: var(--blue);
+        }
+
+        .quiz-sidebar::-webkit-scrollbar-button {
+            display: none;
+            width: 0;
+            height: 0;
         }
 
         /* Question Grid */
